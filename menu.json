@@ -1,0 +1,25 @@
+{
+  "headline": "Portallar",
+  "menu": [
+    {
+      "label": "Seçim",
+      "data": {
+        "type": "list",
+        "template": {
+          "type": "button",
+          "layout": "0,0,6,2"
+        },
+        "items": [
+          {
+            "label": "TeamPlay",
+            "action": "menu:https://teamplay.city/msx/menu.json"
+          },
+          {
+            "label": "MSXPlayer",
+            "action": "menu:request:interaction:menu@http://plugins.msxplayer.ru/store.html"
+          }
+        ]
+      }
+    }
+  ]
+}
